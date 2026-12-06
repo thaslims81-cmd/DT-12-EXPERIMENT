@@ -1,1 +1,505 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thaslim | Professional Portfolio</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1120;
+    color: white;
+}
+
+/* Navigation */
+header {
+    background-color: #111a2e;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* Home */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home-content h3 {
+    font-size: 23px;
+    color: #a78bfa;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.home-content p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+}
+
+.btn:hover {
+    background: #6d28d9;
+}
+
+.profile {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8b5cf6, #ec4899);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    font-weight: bold;
+    border: 8px solid #252e46;
+}
+
+/* Common Sections */
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #a78bfa;
+}
+
+/* About */
+.about {
+    background-color: #111a2e;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #cbd5e1;
+    line-height: 2;
+    font-size: 17px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill {
+    background: #18243c;
+    padding: 30px 40px;
+    border-radius: 12px;
+    border: 1px solid #394765;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #8b5cf6;
+    transform: translateY(-8px);
+}
+
+/* Education */
+.education {
+    background: #111a2e;
+}
+
+.education-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background: #1b2942;
+    border-left: 5px solid #a78bfa;
+    border-radius: 10px;
+    line-height: 2;
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project {
+    background: #18243c;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    background: #263452;
+}
+
+.project h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Certificates */
+.certificates {
+    background: #111a2e;
+}
+
+.certificates-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.certificate {
+    background: #18243c;
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #394765;
+    transition: 0.3s;
+}
+
+.certificate:hover {
+    transform: translateY(-10px);
+    background: #263452;
+}
+
+.certificate h3 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.certificate p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* Contact */
+.contact {
+    background: #0b1120;
+    text-align: center;
+}
+
+.contact p {
+    margin: 18px;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.contact a.email {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+.contact a.email:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #080d18;
+    color: #a78bfa;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .home {
+        text-align: center;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .profile {
+        width: 220px;
+        height: 220px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+
+    <div class="logo">THASLIM.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- Home Section -->
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>I'm Thaslim</h1>
+
+        <h3>Web Development Enthusiast</h3>
+
+        <p>
+            I am a passionate Information Technology student
+            interested in Web Development, Python Programming
+            and Generative AI. I enjoy creating attractive websites,
+            learning new technologies and building creative
+            digital experiences.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+    <div class="profile">T</div>
+
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        My name is Thaslim. I am an enthusiastic Information
+        Technology student with an interest in Web Development,
+        Python and Generative AI. I love learning new technologies,
+        developing creative projects and improving my programming
+        knowledge. My goal is to become a skilled professional
+        and build innovative digital experiences.
+    </p>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skill">Web Development</div>
+
+        <div class="skill">Python</div>
+
+        <div class="skill">Generative AI</div>
+
+    </div>
+
+</section>
+
+<!-- Education Section -->
+<section class="education" id="education">
+
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-box">
+
+        <h3>Bachelor of Technology (B.Tech)</h3>
+
+        <p>Branch: Information Technology</p>
+
+        <p>Year: Currently Pursuing</p>
+
+        <p>Interest: Web Development and Python</p>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+
+            <h3>College Website</h3>
+
+            <p>
+                A professional college website created using
+                HTML and CSS with different sections and
+                navigation links.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Online Shopping Website</h3>
+
+            <p>
+                An attractive shopping webpage with product
+                details, categories and navigation.
+            </p>
+
+        </div>
+
+        <div class="project">
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+                A personal portfolio website to showcase
+                my skills, education and projects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Certificates Section -->
+<section class="certificates" id="certificates">
+
+    <h2 class="heading">My <span>Certificates</span></h2>
+
+    <div class="certificates-container">
+
+        <div class="certificate">
+        
+            <h3>Generative AI</h3>
+
+            <p>Generative AI Certificate</p>
+<img src="C:\Users\Dell\Pictures\Screenshots\Screenshot 2026-12-06 105321.png" width="200">
+
+            <p>AI Tools and Technologies</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p>Email:
+        <a class="email" href="mailto:thaslim81@gmail.com">
+            thaslim81@gmail.com
+        </a>
+    </p>
+
+    <p>Location: India</p>
+
+    <p>Let's connect and create something amazing!</p>
+
+    <a href="mailto:thaslim81@gmail.com" class="btn">
+        Send Email
+    </a>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <p>© 2026 THASLIM | All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
+
